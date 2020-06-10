@@ -10,9 +10,9 @@ Selly is a delivery robot software which drives autonomously.
 * [Design](
 
 ## Documents
-* [Cartographer](https://github.com/seraaaayeo/SellyDev/wiki/Cartographer)
-* [ROS-Networking](https://github.com/seraaaayeo/SellyDev/wiki/ROS-Networking)
-* [Test robot](https://github.com/seraaaayeo/SellyDev/wiki/Test-Robot)
+* [Cartographer](https://github.com/seraaaayeo/SellyDev/wiki/Cartographer) : Note for using cartographer
+* [ROS-Networking](https://github.com/seraaaayeo/SellyDev/wiki/ROS-Networking) : How to networking more than 2 computer with ROS
+* [Test robot](https://github.com/seraaaayeo/SellyDev/wiki/Test-Robot) : How we run test robot with source of [software_branch](https://github.com/seraaaayeo/SellyDev/tree/software)
 
 ## Search
 * [Architecture about auto-driving car](https://github.com/seraaaayeo/SellyDev/wiki/%5B%EC%9E%90%EB%A3%8C%EC%A1%B0%EC%82%AC%5DAbout-auto-driving-logic)

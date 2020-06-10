@@ -1,7 +1,7 @@
-### Home
+### [Home](https://github.com/seraaaayeo/SellyDev/wiki)
 * [Plan](https://github.com/seraaaayeo/SellyDev/wiki#plan)
   * [Workflow](https://github.com/seraaaayeo/SellyDev/wiki/Our-workflow)
-  * [Design]
+  * [Design](https://github.com/seraaaayeo/SellyDev/wiki/Hardware-Design)
 
 * [Documents](https://github.com/seraaaayeo/SellyDev/wiki#documents)
   * [Cartographer](https://github.com/seraaaayeo/SellyDev/wiki/Cartographer)

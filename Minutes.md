@@ -2,7 +2,7 @@
 
 |  <center>Turn</center> |  <center>Date</center> |  
 |:--------|:--------:|
-|**3** | <center>[Feb/01/2020]()</center> |
+|**3** | <center>[Feb/01/2020](https://github.com/seraaaayeo/SellyDev/wiki/%5B%ED%9A%8C%EC%9D%98%EB%A1%9D%5D2020-02-01)</center> |
 |**5** | <center>[Feb/15/2020]()</center> |
 |**6** | <center>[Feb/26/2020]()</center> |
 |**21** | <center>[Mar/27/2020]()</center> |

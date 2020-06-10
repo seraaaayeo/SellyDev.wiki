@@ -7,7 +7,7 @@ Selly is a delivery robot software which drives autonomously.
 
 ## Plan
 * [Workflow](https://github.com/seraaaayeo/SellyDev/wiki/Our-workflow)
-* [Design](
+* [Design](https://github.com/seraaaayeo/SellyDev/wiki/Hardware-Design)
 
 ## Documents
 * [Cartographer](https://github.com/seraaaayeo/SellyDev/wiki/Cartographer) : Note for using cartographer

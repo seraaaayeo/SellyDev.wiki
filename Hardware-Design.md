@@ -1,0 +1,2 @@
+![200219_하드웨어 설계도](https://user-images.githubusercontent.com/53554014/84247957-bec59600-ab43-11ea-8c48-8c8c22abf80b.jpg)
+![200322_하드웨어 디자인 (2)](https://user-images.githubusercontent.com/53554014/84247960-bf5e2c80-ab43-11ea-922f-14f2499a4a46.PNG)

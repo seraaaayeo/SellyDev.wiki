@@ -1,4 +1,4 @@
-## Some Meetings
+## Meetings
 
 |  <center>Number</center> |  <center>Date</center> |  
 |:--------|:--------:|
